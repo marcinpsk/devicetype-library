@@ -1,5 +1,4 @@
 ---
 name: SFP56
-slug: generic-sfp56
-manufacturer: Generic
+slug: sfp56
 description: SFP56 pluggable transceiver form factor
